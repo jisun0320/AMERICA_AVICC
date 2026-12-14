@@ -1,31 +1,16 @@
-# AEIVCC — America–Europe International Violin Concerto Competition
+# AEIVCC website — final version
 
-Official website of the America–Europe International Violin Concerto Competition.
+America–Europe International Violin Concerto Competition
 
 ## Files
+- index.html — the whole site
+- img/ — photos and logos used by index.html (keep this folder name and place it next to index.html)
+- .nojekyll — lets GitHub Pages serve every file as it is
 
-```
-index.html          The whole site (all pages, styles and scripts)
-img/                Photos and logos
-```
+## Upload to GitHub
+1. In the repository, delete the old files (old index.html and any other old pages or folders).
+2. Upload index.html, .nojekyll and the whole img folder to the top level of the repository.
+   Easiest: drag the unzipped folder's contents onto the GitHub "Add file > Upload files" page, so the img folder keeps its name.
+3. Commit, wait 1–2 minutes, then refresh the site with Ctrl+Shift+R (Cmd+Shift+R on Mac).
 
-## Publish with GitHub Pages
-
-1. Create a new repository on GitHub (for example `aeivcc`).
-2. Upload every file in this folder, keeping the `img` folder as it is.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-5. After a minute the site is live at `https://<your-account>.github.io/<repository>/`.
-
-To use your own domain (for example `www.aeivcc.com`), enter it under **Settings → Pages → Custom domain** and add the DNS records GitHub shows.
-
-## Links to fill in
-
-Open `index.html`, search for `const LINKS` and add the addresses between the quotes:
-
-```js
-const LINKS={apply:"",email:"america.aeivcc@gmail.com",instagram:"",youtube:"",facebook:""};
-```
-
-- `apply` — the Jotform application form URL (all “Apply Online” buttons)
-- `instagram`, `youtube`, `facebook` — the social media pages (Contact page icons)
+Links to add later: open index.html, search for `const LINKS` and fill in apply (Jotform), instagram, youtube, facebook.
